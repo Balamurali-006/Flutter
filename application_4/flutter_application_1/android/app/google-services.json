@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "257308325965",
+    "project_id": "lenin-2e9d2",
+    "storage_bucket": "lenin-2e9d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257308325965:android:861b3750857a35121d4404",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhuXdrXWxaXLWgZrqZLV0EwNPZ_Igw7F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
